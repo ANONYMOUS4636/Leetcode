@@ -12,10 +12,9 @@ class Solution {
             }
             else{
                 if(i-j>max)max=i-j;
-                set.remove(s.charAt(j));
                 while(j<=i && s.charAt(j)!=s.charAt(i)){
-                    j++;
                     set.remove(s.charAt(j));
+                    j++;
                 }
                     set.remove(s.charAt(j));
                     j++;
