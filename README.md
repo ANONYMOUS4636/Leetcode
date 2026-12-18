@@ -124,6 +124,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0242-valid-anagram](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0242-valid-anagram) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ANONYMOUS4636/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3731-find-missing-elements](https://github.com/ANONYMOUS4636/Leetcode/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
 |  |
@@ -277,6 +278,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ANONYMOUS4636/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -299,6 +301,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ANONYMOUS4636/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
 | ------- |
@@ -326,6 +329,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ANONYMOUS4636/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -336,6 +340,7 @@
 | [0112-path-sum](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0226-invert-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ANONYMOUS4636/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Backtracking
 |  |
 | ------- |
