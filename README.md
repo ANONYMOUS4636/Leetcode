@@ -56,6 +56,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -256,6 +257,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0509-fibonacci-number](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -427,5 +429,6 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
