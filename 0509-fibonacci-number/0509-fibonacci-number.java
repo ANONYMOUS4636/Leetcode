@@ -1,6 +1,6 @@
 class Solution {
     public int fib(int n) {
-        int[] dp=new int[n];
+        int[] dp=new int[n+1];
         Arrays.fill(dp,0);
         return helper(n,dp);
     }
