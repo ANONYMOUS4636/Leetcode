@@ -33,6 +33,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0682-baseball-game) |
+| [0746-min-cost-climbing-stairs](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0973-k-closest-points-to-origin](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1046-last-stone-weight) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -257,6 +258,7 @@
 | ------- |
 | [0085-maximal-rectangle](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0509-fibonacci-number](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/ANONYMOUS4636/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/ANONYMOUS4636/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Queue
 |  |
